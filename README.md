@@ -17,4 +17,11 @@ Show .txt from folder(s)
 5. Edit .ini to your choseen folder
 
 ## Licence
+
+All Rights Reserved
 Don't copy code wthout permission.
+
+
+# Notes
+
+Contact if you need pro version with more features and optimized for RAM
