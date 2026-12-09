@@ -14,12 +14,12 @@ Show .txt from folder(s)
 2. Extract it with all files inside a folder.
 3. Move folder under Rainmeter\Skins.
 4. Load the skin.
-5. Edit .ini to your choseen folder
+5. Edit .ini to your chosen folder
 
 ## Licence
 
 All Rights Reserved
-Don't copy code wthout permission.
+Don't copy code without permission.
 
 
 # Notes
